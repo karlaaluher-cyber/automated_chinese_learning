@@ -417,7 +417,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 3,健康,jian kang,jiàn kāng,jian4 kang1,healthy; health,形,https://api.wohuimandarin.com/nls/tts?text=%E5%81%A5%E5%BA%B7,4.0
 3,见面,jian mian,jiàn miàn,jian4 mian4,to meet,动,https://api.wohuimandarin.com/nls/tts?text=%E8%A7%81%E9%9D%A2,5.0
 3,讲,jiang,jiǎng,jiang3,speak,动,https://api.wohuimandarin.com/nls/tts?text=ji%C7%8Eng,5.0
-3,教,jiao,jiāo,jiao1,to teach,动,https://api.wohuimandarin.com/nls/tts?text=ji%C4%81o,4.0
+3,教,jiao,jiāo,jiao1,to teach,动,https://api.wohuimandarin.com/nls/tts?text=ji%C4%81o,5.0
 3,脚,jiao,jiǎo,jiao3,foot,名,https://api.wohuimandarin.com/nls/tts?text=ji%C7%8Eo,4.0
 3,角,jiao,jiǎo,jiao3,horn; corner; jiao (written) [unit of currency = 0.1 yuan],量,https://api.wohuimandarin.com/nls/tts?text=ji%C7%8Eo,4.0
 3,接,jie,jiē,jie1,connect,动,https://api.wohuimandarin.com/nls/tts?text=ji%C4%93,4.0
@@ -900,7 +900,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 4,满,man,mǎn,man3,reach a quota or limit; full,形,https://api.wohuimandarin.com/nls/tts?text=m%C7%8En,0.0
 4,毛,mao,máo,mao2,hair; fur; crude,名,https://api.wohuimandarin.com/nls/tts?text=m%C3%A1o,0.0
 4,毛巾,mao jin,máo jīn,mao2 jin1,towel,名,https://api.wohuimandarin.com/nls/tts?text=%E6%AF%9B%E5%B7%BE,0.0
-4,美丽,mei li,měi lì,mei3 li4,pretty,形,https://api.wohuimandarin.com/nls/tts?text=%E7%BE%8E%E4%B8%BD,1.0
+4,美丽,mei li,měi lì,mei3 li4,pretty,形,https://api.wohuimandarin.com/nls/tts?text=%E7%BE%8E%E4%B8%BD,2.0
 4,梦,meng,mèng,meng4,dream,名,https://api.wohuimandarin.com/nls/tts?text=m%C3%A8ng,5.0
 4,迷路,mi lu,mí lù,mi2 lu4,lose the way; get lost,动,https://api.wohuimandarin.com/nls/tts?text=%E8%BF%B7%E8%B7%AF,1.0
 4,密码,mi ma,mì mǎ,mi4 ma3,code,名,https://api.wohuimandarin.com/nls/tts?text=%E5%AF%86%E7%A0%81,1.0
@@ -940,7 +940,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 4,千万,qian wan,qiān wàn,qian1 wan4,ten million,副,https://api.wohuimandarin.com/nls/tts?text=%E5%8D%83%E4%B8%87,0.0
 4,签证,qian zheng,qiān zhèng,qian1 zheng4,visa,名,https://api.wohuimandarin.com/nls/tts?text=%E7%AD%BE%E8%AF%81,0.0
 4,敲,qiao,qiāo,qiao1,to hit,动,https://api.wohuimandarin.com/nls/tts?text=qi%C4%81o,0.0
-4,桥,qiao,qiáo,qiao2,bridge,名,https://api.wohuimandarin.com/nls/tts?text=qi%C3%A1o,1.0
+4,桥,qiao,qiáo,qiao2,bridge,名,https://api.wohuimandarin.com/nls/tts?text=qi%C3%A1o,2.0
 4,巧克力,qiao ke li,qiǎo kè lì,qiao3 ke4 li4,chocolate,名,https://api.wohuimandarin.com/nls/tts?text=%E5%B7%A7%E5%85%8B%E5%8A%9B,0.0
 4,亲戚,qin qi,qīn qi,qin1 qi5,relatives,名,https://api.wohuimandarin.com/nls/tts?text=%E4%BA%B2%E6%88%9A,0.0
 4,轻,qing,qīng,qing1,light-weight,形,https://api.wohuimandarin.com/nls/tts?text=q%C4%ABng,0.0
@@ -1076,7 +1076,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 4,效果,xiao guo,xiào guǒ,xiao4 guo3,result,名,https://api.wohuimandarin.com/nls/tts?text=%E6%95%88%E6%9E%9C,4.0
 4,笑话,xiao hua,xiào huà,xiao4 hua4,joke,名,https://api.wohuimandarin.com/nls/tts?text=%E7%AC%91%E8%AF%9D,0.0
 4,辛苦,xin ku,xīn kǔ,xin1 ku3,hard; tough [work; life],形,https://api.wohuimandarin.com/nls/tts?text=%E8%BE%9B%E8%8B%A6,1.0
-4,心情,xin qing,xīn qíng,xin1 qing2,mood,名,https://api.wohuimandarin.com/nls/tts?text=%E5%BF%83%E6%83%85,0.0
+4,心情,xin qing,xīn qíng,xin1 qing2,mood,名,https://api.wohuimandarin.com/nls/tts?text=%E5%BF%83%E6%83%85,1.0
 4,信封,xin feng,xìn fēng,xin4 feng1,envelope,名,https://api.wohuimandarin.com/nls/tts?text=%E4%BF%A1%E5%B0%81,0.0
 4,信息,xin xi,xìn xī,xin4 xi1,news; information,名,https://api.wohuimandarin.com/nls/tts?text=%E4%BF%A1%E6%81%AF,0.0
 4,信心,xin xin,xìn xīn,xin4 xin1,confidence,名,https://api.wohuimandarin.com/nls/tts?text=%E4%BF%A1%E5%BF%83,0.0
@@ -1113,7 +1113,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 4,以,yi,yǐ,yi3,using because of; so as to,介,https://api.wohuimandarin.com/nls/tts?text=y%C7%90,0.0
 4,以为,yi wei,yǐ wéi,yi3 wei2,think; feel; reckon,动,https://api.wohuimandarin.com/nls/tts?text=%E4%BB%A5%E4%B8%BA,5.0
 4,意见,yi jian,yì jiàn,yi4 jian4,idea,名,https://api.wohuimandarin.com/nls/tts?text=%E6%84%8F%E8%A7%81,0.0
-4,艺术,yi shu,yì shù,yi4 shu4,art,名,https://api.wohuimandarin.com/nls/tts?text=%E8%89%BA%E6%9C%AF,0.0
+4,艺术,yi shu,yì shù,yi4 shu4,art,名,https://api.wohuimandarin.com/nls/tts?text=%E8%89%BA%E6%9C%AF,1.0
 4,因此,yin ci,yīn cǐ,yin1 ci3,because of this,连,https://api.wohuimandarin.com/nls/tts?text=%E5%9B%A0%E6%AD%A4,1.0
 4,引起,yin qi,yǐn qǐ,yin3 qi3,to give rise to,动,https://api.wohuimandarin.com/nls/tts?text=%E5%BC%95%E8%B5%B7,2.0
 4,印象,yin xiang,yìn xiàng,yin4 xiang4,impression,名,https://api.wohuimandarin.com/nls/tts?text=%E5%8D%B0%E8%B1%A1,0.0
@@ -1129,7 +1129,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 4,尤其,you qi,yóu qí,you2 qi2,especially,副,https://api.wohuimandarin.com/nls/tts?text=%E5%B0%A4%E5%85%B6,1.0
 4,由于,you yu,yóu yú,you2 yu2,due to,介/连,https://api.wohuimandarin.com/nls/tts?text=%E7%94%B1%E4%BA%8E,1.0
 4,友好,you hao,yǒu hǎo,you3 hao3,friendly,形,https://api.wohuimandarin.com/nls/tts?text=%E5%8F%8B%E5%A5%BD,0.0
-4,有趣,you qu,yǒu qù,you3 qu4,interesting; fascinating,形,https://api.wohuimandarin.com/nls/tts?text=%E6%9C%89%E8%B6%A3,0.0
+4,有趣,you qu,yǒu qù,you3 qu4,interesting; fascinating,形,https://api.wohuimandarin.com/nls/tts?text=%E6%9C%89%E8%B6%A3,1.0
 4,友谊,you yi,yǒu yì,you3 yi4,companionship,名,https://api.wohuimandarin.com/nls/tts?text=%E5%8F%8B%E8%B0%8A,0.0
 4,愉快,yu kuai,yú kuài,yu2 kuai4,joyful,形,https://api.wohuimandarin.com/nls/tts?text=%E6%84%89%E5%BF%AB,0.0
 4,于是,yu shi,yú shì,yu2 shi4,as a result,连,https://api.wohuimandarin.com/nls/tts?text=%E4%BA%8E%E6%98%AF,0.0
@@ -1138,12 +1138,12 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 4,羽毛球,yu mao qiu,yǔ máo qiú,yu3 mao2 qiu2,badminton,名,https://api.wohuimandarin.com/nls/tts?text=%E7%BE%BD%E6%AF%9B%E7%90%83,0.0
 4,语言,yu yan,yǔ yán,yu3 yan2,language,名,https://api.wohuimandarin.com/nls/tts?text=%E8%AF%AD%E8%A8%80,0.0
 4,预习,yu xi,yù xí,yu4 xi2,to prepare a lesson,动,https://api.wohuimandarin.com/nls/tts?text=%E9%A2%84%E4%B9%A0,0.0
-4,原来,yuan lai,yuán lái,yuan2 lai2,originally,副/形,https://api.wohuimandarin.com/nls/tts?text=%E5%8E%9F%E6%9D%A5,2.0
+4,原来,yuan lai,yuán lái,yuan2 lai2,originally,副/形,https://api.wohuimandarin.com/nls/tts?text=%E5%8E%9F%E6%9D%A5,3.0
 4,原谅,yuan liang,yuán liàng,yuan2 liang4,to excuse,动,https://api.wohuimandarin.com/nls/tts?text=%E5%8E%9F%E8%B0%85,1.0
 4,原因,yuan yin,yuán yīn,yuan2 yin1,reason,名,https://api.wohuimandarin.com/nls/tts?text=%E5%8E%9F%E5%9B%A0,1.0
 4,约会,yue hui,yuē huì,yue1 hui4,appointment,名,https://api.wohuimandarin.com/nls/tts?text=%E7%BA%A6%E4%BC%9A,0.0
 4,阅读,yue du,yuè dú,yue4 du2,reading,动,https://api.wohuimandarin.com/nls/tts?text=%E9%98%85%E8%AF%BB,0.0
-4,云,yun,yún,yun2,cloud,名,https://api.wohuimandarin.com/nls/tts?text=y%C3%BAn,2.0
+4,云,yun,yún,yun2,cloud,名,https://api.wohuimandarin.com/nls/tts?text=y%C3%BAn,3.0
 4,允许,yun xu,yǔn xǔ,yun3 xu3,allow; permit,动,https://api.wohuimandarin.com/nls/tts?text=%E5%85%81%E8%AE%B8,4.0
 4,杂志,za zhi,zá zhì,za2 zhi4,magazine,名,https://api.wohuimandarin.com/nls/tts?text=%E6%9D%82%E5%BF%97,0.0
 4,咱们,zan men,zán men,zan2 men5,we [you and me etc.],代,https://api.wohuimandarin.com/nls/tts?text=%E5%92%B1%E4%BB%AC,0.0
@@ -1247,7 +1247,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 5,辩论,bian lun,biàn lùn,bian4 lun4,argue; debate,动,https://api.wohuimandarin.com/nls/tts?text=%E8%BE%A9%E8%AE%BA,0.0
 5,标点,biao dian,biāo diǎn,biao1 dian3,punctuation,名,https://api.wohuimandarin.com/nls/tts?text=%E6%A0%87%E7%82%B9,0.0
 5,标志,biao zhi,biāo zhì,biao1 zhi4,sign; symbol; hallmark,动/名,https://api.wohuimandarin.com/nls/tts?text=%E6%A0%87%E5%BF%97,0.0
-5,表达,biao da,biǎo dá,biao3 da2,to voice (an opinion),动,https://api.wohuimandarin.com/nls/tts?text=%E8%A1%A8%E8%BE%BE,0.0
+5,表达,biao da,biǎo dá,biao3 da2,to voice (an opinion),动,https://api.wohuimandarin.com/nls/tts?text=%E8%A1%A8%E8%BE%BE,1.0
 5,表面,biao mian,biǎo miàn,biao3 mian4,surface,名,https://api.wohuimandarin.com/nls/tts?text=%E8%A1%A8%E9%9D%A2,0.0
 5,表明,biao ming,biǎo míng,biao3 ming2,make known; state clearly; indicate,动,https://api.wohuimandarin.com/nls/tts?text=%E8%A1%A8%E6%98%8E,0.0
 5,表情,biao qing,biǎo qíng,biao3 qing2,expression; look,名,https://api.wohuimandarin.com/nls/tts?text=%E8%A1%A8%E6%83%85,0.0
@@ -1593,7 +1593,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 5,合法,he fa,hé fǎ,he2 fa3,legal; legitimate; rightful,形,https://api.wohuimandarin.com/nls/tts?text=%E5%90%88%E6%B3%95,0.0
 5,何况,he kuang,hé kuàng,he2 kuang4,much less; let alone,连,https://api.wohuimandarin.com/nls/tts?text=%E4%BD%95%E5%86%B5,0.0
 5,合理,he li,hé lǐ,he2 li3,rational; reasonable; equitable,形,https://api.wohuimandarin.com/nls/tts?text=%E5%90%88%E7%90%86,0.0
-5,和平,he ping,hé píng,he2 ping2,peace; mild,名,https://api.wohuimandarin.com/nls/tts?text=%E5%92%8C%E5%B9%B3,0.0
+5,和平,he ping,hé píng,he2 ping2,peace; mild,名,https://api.wohuimandarin.com/nls/tts?text=%E5%92%8C%E5%B9%B3,1.0
 5,合同,he tong,hé tong,he2 tong5,agreement; contract,名,https://api.wohuimandarin.com/nls/tts?text=%E5%90%88%E5%90%8C,0.0
 5,核心,he xin,hé xīn,he2 xin1,core; kernel; heart,名,https://api.wohuimandarin.com/nls/tts?text=%E6%A0%B8%E5%BF%83,0.0
 5,合影,he ying,hé yǐng,he2 ying3,group photo,动,https://api.wohuimandarin.com/nls/tts?text=%E5%90%88%E5%BD%B1,0.0
@@ -1625,7 +1625,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 5,挥,hui,huī,hui1,wave; wield; wipe off,动,https://api.wohuimandarin.com/nls/tts?text=hu%C4%AB,0.0
 5,灰,hui,huī,hui1,grey; ash; dust,形,https://api.wohuimandarin.com/nls/tts?text=hu%C4%AB,0.0
 5,灰尘,hui chen,huī chén,hui1 chen2,dust; dirt; ash,名,https://api.wohuimandarin.com/nls/tts?text=%E7%81%B0%E5%B0%98,0.0
-5,恢复,hui fu,huī fù,hui1 fu4,resume; renew; to recover,动,https://api.wohuimandarin.com/nls/tts?text=%E6%81%A2%E5%A4%8D,3.0
+5,恢复,hui fu,huī fù,hui1 fu4,resume; renew; to recover,动,https://api.wohuimandarin.com/nls/tts?text=%E6%81%A2%E5%A4%8D,4.0
 5,灰心,hui xin,huī xīn,hui1 xin1,to lose heart; to be discouraged; be disappointed,形,https://api.wohuimandarin.com/nls/tts?text=%E7%81%B0%E5%BF%83,0.0
 5,汇率,hui lv,huì lǜ,hui4 lv4,exchange rate,名,https://api.wohuimandarin.com/nls/tts?text=%E6%B1%87%E7%8E%87,0.0
 5,婚礼,hun li,hūn lǐ,hun1 li3,wedding,名,https://api.wohuimandarin.com/nls/tts?text=%E5%A9%9A%E7%A4%BC,0.0
@@ -2203,7 +2203,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 5,无奈,wu nai,wú nài,wu2 nai4,cannot help but; have no alternative; have no choice,动,https://api.wohuimandarin.com/nls/tts?text=%E6%97%A0%E5%A5%88,0.0
 5,无数,wu shu,wú shù,wu2 shu4,innumerable; countless; myriad,形,https://api.wohuimandarin.com/nls/tts?text=%E6%97%A0%E6%95%B0,1.0
 5,无所谓,wu suo wei,wú suǒ wèi,wu2 suo3 wei4,to be indifferent,形,https://api.wohuimandarin.com/nls/tts?text=%E6%97%A0%E6%89%80%E8%B0%93,0.0
-5,武术,wu shu,wǔ shù,wu3 shu4,martial arts,名,https://api.wohuimandarin.com/nls/tts?text=%E6%AD%A6%E6%9C%AF,2.0
+5,武术,wu shu,wǔ shù,wu3 shu4,martial arts,名,https://api.wohuimandarin.com/nls/tts?text=%E6%AD%A6%E6%9C%AF,3.0
 5,勿,wu,wù,wu4,do not,副,https://api.wohuimandarin.com/nls/tts?text=w%C3%B9,0.0
 5,雾,wu,wù,wu4,fog,名,https://api.wohuimandarin.com/nls/tts?text=w%C3%B9,0.0
 5,物理,wu li,wù lǐ,wu4 li3,physics,名,https://api.wohuimandarin.com/nls/tts?text=%E7%89%A9%E7%90%86,0.0
