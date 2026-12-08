@@ -529,7 +529,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 3,万,wan,wàn,wan4,ten thousand,数,https://api.wohuimandarin.com/nls/tts?text=w%C3%A0n,5.0
 3,忘记,wang ji,wàng jì,wang4 ji4,forget,动,https://api.wohuimandarin.com/nls/tts?text=%E5%BF%98%E8%AE%B0,5.0
 3,位,wei,wèi,wei4,position,量,https://api.wohuimandarin.com/nls/tts?text=w%C3%A8i,5.0
-3,为,wei,wèi,wei4,for (someone; something); to do; to be,介,https://api.wohuimandarin.com/nls/tts?text=w%C3%A8i,4.0
+3,为,wei,wèi,wei4,for (someone; something); to do; to be,介,https://api.wohuimandarin.com/nls/tts?text=w%C3%A8i,5.0
 3,为了,wei le,wèi le,wei4 le5,in order to,介,https://api.wohuimandarin.com/nls/tts?text=%E4%B8%BA%E4%BA%86,6.0
 3,文化,wen hua,wén huà,wen2 hua4,culture,名,https://api.wohuimandarin.com/nls/tts?text=%E6%96%87%E5%8C%96,4.0
 3,西,xi,xī,xi1,west,名,https://api.wohuimandarin.com/nls/tts?text=x%C4%AB,4.0
@@ -1006,7 +1006,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 4,顺便,shun bian,shùn biàn,shun4 bian4,in passing; incidentally,副,https://api.wohuimandarin.com/nls/tts?text=%E9%A1%BA%E4%BE%BF,0.0
 4,顺利,shun li,shùn lì,shun4 li4,smooth,形,https://api.wohuimandarin.com/nls/tts?text=%E9%A1%BA%E5%88%A9,1.0
 4,顺序,shun xu,shùn xù,shun4 xu4,sequence,名,https://api.wohuimandarin.com/nls/tts?text=%E9%A1%BA%E5%BA%8F,0.0
-4,说明,shuo ming,shuō míng,shuo1 ming2,to explain; instruction,动,https://api.wohuimandarin.com/nls/tts?text=%E8%AF%B4%E6%98%8E,0.0
+4,说明,shuo ming,shuō míng,shuo1 ming2,to explain; instruction,动,https://api.wohuimandarin.com/nls/tts?text=%E8%AF%B4%E6%98%8E,1.0
 4,硕士,shuo shi,shuò shì,shuo4 shi4,master's degree,名,https://api.wohuimandarin.com/nls/tts?text=%E7%A1%95%E5%A3%AB,0.0
 4,死,si,sǐ,si3,die; extremely; rigid,形,https://api.wohuimandarin.com/nls/tts?text=s%C7%90,5.0
 4,速度,su du,sù dù,su4 du4,speed,名,https://api.wohuimandarin.com/nls/tts?text=%E9%80%9F%E5%BA%A6,1.0
@@ -1541,7 +1541,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 5,构成,gou cheng,gòu chéng,gou4 cheng2,to constitute; form; consist of,名,https://api.wohuimandarin.com/nls/tts?text=%E6%9E%84%E6%88%90,0.0
 5,姑姑,gu gu,gū gu,gu1 gu5,aunt [father's sister],名,https://api.wohuimandarin.com/nls/tts?text=%E5%A7%91%E5%A7%91,0.0
 5,姑娘,gu niang,gū niang,gu1 niang5,girl,名,https://api.wohuimandarin.com/nls/tts?text=%E5%A7%91%E5%A8%98,0.0
-5,古代,gu dai,gǔ dài,gu3 dai4,ancient; archaic; antiquity,名,https://api.wohuimandarin.com/nls/tts?text=%E5%8F%A4%E4%BB%A3,2.0
+5,古代,gu dai,gǔ dài,gu3 dai4,ancient; archaic; antiquity,名,https://api.wohuimandarin.com/nls/tts?text=%E5%8F%A4%E4%BB%A3,3.0
 5,古典,gu dian,gǔ diǎn,gu3 dian3,classical,形,https://api.wohuimandarin.com/nls/tts?text=%E5%8F%A4%E5%85%B8,0.0
 5,股票,gu piao,gǔ piào,gu3 piao4,shares; stock; equity,名,https://api.wohuimandarin.com/nls/tts?text=%E8%82%A1%E7%A5%A8,0.0
 5,骨头,gu tou,gǔ tou,gu3 tou5,bone,名,https://api.wohuimandarin.com/nls/tts?text=%E9%AA%A8%E5%A4%B4,0.0
@@ -1970,7 +1970,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 5,劝,quan,quàn,quan4,advise; urge; try to persuade,动,https://api.wohuimandarin.com/nls/tts?text=qu%C3%A0n,0.0
 5,缺乏,que fa,quē fá,que1 fa2,be short of; lack; deficiency,动,https://api.wohuimandarin.com/nls/tts?text=%E7%BC%BA%E4%B9%8F,0.0
 5,确定,que ding,què dìng,que4 ding4,define; fix; determine,动,https://api.wohuimandarin.com/nls/tts?text=%E7%A1%AE%E5%AE%9A,0.0
-5,确认,que ren,què rèn,que4 ren4,affirm; confirm; acknowledge,动,https://api.wohuimandarin.com/nls/tts?text=%E7%A1%AE%E8%AE%A4,0.0
+5,确认,que ren,què rèn,que4 ren4,affirm; confirm; acknowledge,动,https://api.wohuimandarin.com/nls/tts?text=%E7%A1%AE%E8%AE%A4,1.0
 5,群,qun,qún,qun2,group,名,https://api.wohuimandarin.com/nls/tts?text=q%C3%BAn,0.0
 5,燃烧,ran shao,rán shāo,ran2 shao1,burn; kindle; set on fire,动,https://api.wohuimandarin.com/nls/tts?text=%E7%87%83%E7%83%A7,0.0
 5,绕,rao,rào,rao4,wind; coil; move round,动,https://api.wohuimandarin.com/nls/tts?text=r%C3%A0o,0.0
@@ -2330,7 +2330,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 5,迎接,ying jie,yíng jiē,ying2 jie1,welcome; greet; reception,动,https://api.wohuimandarin.com/nls/tts?text=%E8%BF%8E%E6%8E%A5,0.0
 5,营养,ying yang,yíng yǎng,ying2 yang3,nutrition; nourishment,名,https://api.wohuimandarin.com/nls/tts?text=%E8%90%A5%E5%85%BB,0.0
 5,营业,ying ye,yíng yè,ying2 ye4,do business,动,https://api.wohuimandarin.com/nls/tts?text=%E8%90%A5%E4%B8%9A,0.0
-5,影子,ying zi,yǐng zi,ying3 zi5,shadow; reflection; trace,名,https://api.wohuimandarin.com/nls/tts?text=%E5%BD%B1%E5%AD%90,4.0
+5,影子,ying zi,yǐng zi,ying3 zi5,shadow; reflection; trace,名,https://api.wohuimandarin.com/nls/tts?text=%E5%BD%B1%E5%AD%90,5.0
 5,硬,ying,yìng,ying4,hard,形,https://api.wohuimandarin.com/nls/tts?text=y%C3%ACng,0.0
 5,应付,ying fu,yìng fu,ying4 fu5,deal with; cope with; handle,动,https://api.wohuimandarin.com/nls/tts?text=%E5%BA%94%E4%BB%98,0.0
 5,硬件,ying jian,yìng jiàn,ying4 jian4,hardware,名,https://api.wohuimandarin.com/nls/tts?text=%E7%A1%AC%E4%BB%B6,0.0
@@ -2426,7 +2426,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 5,秩序,zhi xu,zhì xù,zhi4 xu4,order; sequence,名,https://api.wohuimandarin.com/nls/tts?text=%E7%A7%A9%E5%BA%8F,0.0
 5,至于,zhi yu,zhì yú,zhi4 yu2,go so far as to,介,https://api.wohuimandarin.com/nls/tts?text=%E8%87%B3%E4%BA%8E,0.0
 5,志愿者,zhi yuan zhe,zhì yuàn zhě,zhi4 yuan4 zhe3,volunteer,名,https://api.wohuimandarin.com/nls/tts?text=%E5%BF%97%E6%84%BF%E8%80%85,0.0
-5,制造,zhi zao,zhì zào,zhi4 zao4,to manufacture,动,https://api.wohuimandarin.com/nls/tts?text=%E5%88%B6%E9%80%A0,0.0
+5,制造,zhi zao,zhì zào,zhi4 zao4,to manufacture,动,https://api.wohuimandarin.com/nls/tts?text=%E5%88%B6%E9%80%A0,1.0
 5,制作,zhi zuo,zhì zuò,zhi4 zuo4,manufacture,动,https://api.wohuimandarin.com/nls/tts?text=%E5%88%B6%E4%BD%9C,0.0
 5,中介,zhong jie,zhōng jiè,zhong1 jie4,intermediary,名,https://api.wohuimandarin.com/nls/tts?text=%E4%B8%AD%E4%BB%8B,0.0
 5,中心,zhong xin,zhōng xīn,zhong1 xin1,centre,名,https://api.wohuimandarin.com/nls/tts?text=%E4%B8%AD%E5%BF%83,0.0
@@ -2560,7 +2560,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 6,报仇,bao chou,bào chóu,bao4 chou2,revenge; avenge,动,https://api.wohuimandarin.com/nls/tts?text=%E6%8A%A5%E4%BB%87,0.0
 6,报酬,bao chou,bào chou,bao4 chou5,reward; remuneration; pay,名,https://api.wohuimandarin.com/nls/tts?text=%E6%8A%A5%E9%85%AC,0.0
 6,报答,bao da,bào dá,bao4 da2,repay; pay back,动,https://api.wohuimandarin.com/nls/tts?text=%E6%8A%A5%E7%AD%94,0.0
-6,爆发,bao fa,bào fā,bao4 fa1,erupt; burst; blow up,动,https://api.wohuimandarin.com/nls/tts?text=%E7%88%86%E5%8F%91,3.0
+6,爆发,bao fa,bào fā,bao4 fa1,erupt; burst; blow up,动,https://api.wohuimandarin.com/nls/tts?text=%E7%88%86%E5%8F%91,4.0
 6,报复,bao fu,bào fù,bao4 fu4,take vengeance on; retaliate,动,https://api.wohuimandarin.com/nls/tts?text=%E6%8A%A5%E5%A4%8D,0.0
 6,抱负,bao fu,bào fù,bao4 fu4,aspiration; ambition; lofty aim,名,https://api.wohuimandarin.com/nls/tts?text=%E6%8A%B1%E8%B4%9F,0.0
 6,曝光,bao guang,bào guāng,bao4 guang1,exposure,动,https://api.wohuimandarin.com/nls/tts?text=%E6%9B%9D%E5%85%89,0.0
@@ -2759,7 +2759,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 6,乘,cheng,chéng,cheng2,to ride on; avail oneself of to multiply,动,https://api.wohuimandarin.com/nls/tts?text=ch%C3%A9ng,0.0
 6,承办,cheng ban,chéng bàn,cheng2 ban4,undertake,动,https://api.wohuimandarin.com/nls/tts?text=%E6%89%BF%E5%8A%9E,0.0
 6,承包,cheng bao,chéng bāo,cheng2 bao1,contract,动,https://api.wohuimandarin.com/nls/tts?text=%E6%89%BF%E5%8C%85,0.0
-6,城堡,cheng bao,chéng bǎo,cheng2 bao3,castle; citadel,名,https://api.wohuimandarin.com/nls/tts?text=%E5%9F%8E%E5%A0%A1,2.0
+6,城堡,cheng bao,chéng bǎo,cheng2 bao3,castle; citadel,名,https://api.wohuimandarin.com/nls/tts?text=%E5%9F%8E%E5%A0%A1,3.0
 6,成本,cheng ben,chéng běn,cheng2 ben3,cost,名,https://api.wohuimandarin.com/nls/tts?text=%E6%88%90%E6%9C%AC,0.0
 6,惩罚,cheng fa,chéng fá,cheng2 fa2,punish; penalise,动,https://api.wohuimandarin.com/nls/tts?text=%E6%83%A9%E7%BD%9A,0.0
 6,成交,cheng jiao,chéng jiāo,cheng2 jiao1,strike a bargain; clinch a deal; conclude a transaction,动,https://api.wohuimandarin.com/nls/tts?text=%E6%88%90%E4%BA%A4,0.0
@@ -3429,7 +3429,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 6,桨,jiang,jiǎng,jiang3,oar; paddle; propeller,名,https://api.wohuimandarin.com/nls/tts?text=ji%C7%8Eng,0.0
 6,奖励,jiang li,jiǎng lì,jiang3 li4,encourage and reward; award; reward,动,https://api.wohuimandarin.com/nls/tts?text=%E5%A5%96%E5%8A%B1,0.0
 6,奖赏,jiang shang,jiǎng shǎng,jiang3 shang3,award; reward,动,https://api.wohuimandarin.com/nls/tts?text=%E5%A5%96%E8%B5%8F,0.0
-6,降临,jiang lin,jiàng lín,jiang4 lin2,befall; arrive,动,https://api.wohuimandarin.com/nls/tts?text=%E9%99%8D%E4%B8%B4,4.0
+6,降临,jiang lin,jiàng lín,jiang4 lin2,befall; arrive,动,https://api.wohuimandarin.com/nls/tts?text=%E9%99%8D%E4%B8%B4,5.0
 6,交叉,jiao cha,jiāo chā,jiao1 cha1,intersect; cross,动,https://api.wohuimandarin.com/nls/tts?text=%E4%BA%A4%E5%8F%89,0.0
 6,交代,jiao dai,jiāo dài,jiao1 dai4,hand over; transfer,动,https://api.wohuimandarin.com/nls/tts?text=%E4%BA%A4%E4%BB%A3,0.0
 6,焦点,jiao dian,jiāo diǎn,jiao1 dian3,focal point; central issue,名,https://api.wohuimandarin.com/nls/tts?text=%E7%84%A6%E7%82%B9,0.0
@@ -3532,7 +3532,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 6,决策,jue ce,jué cè,jue2 ce4,make a strategic decision; decide a policy,动,https://api.wohuimandarin.com/nls/tts?text=%E5%86%B3%E7%AD%96,0.0
 6,绝望,jue wang,jué wàng,jue2 wang4,give up all hope; despair,动,https://api.wohuimandarin.com/nls/tts?text=%E7%BB%9D%E6%9C%9B,5.0
 6,觉悟,jue wu,jué wù,jue2 wu4,consciousness; awareness; understanding,名/动,https://api.wohuimandarin.com/nls/tts?text=%E8%A7%89%E6%82%9F,0.0
-6,觉醒,jue xing,jué xǐng,jue2 xing3,awaken,动,https://api.wohuimandarin.com/nls/tts?text=%E8%A7%89%E9%86%92,2.0
+6,觉醒,jue xing,jué xǐng,jue2 xing3,awaken,动,https://api.wohuimandarin.com/nls/tts?text=%E8%A7%89%E9%86%92,3.0
 6,军队,jun dui,jūn duì,jun1 dui4,armed forces; troops,名,https://api.wohuimandarin.com/nls/tts?text=%E5%86%9B%E9%98%9F,0.0
 6,君子,jun zi,jūn zǐ,jun1 zi3,gentleman,名,https://api.wohuimandarin.com/nls/tts?text=%E5%90%9B%E5%AD%90,0.0
 6,卡通,ka tong,kǎ tōng,ka3 tong1,cartoon,名,https://api.wohuimandarin.com/nls/tts?text=%E5%8D%A1%E9%80%9A,0.0
@@ -4175,7 +4175,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 6,收益,shou yi,shōu yì,shou1 yi4,income; proceeds; earnings,名,https://api.wohuimandarin.com/nls/tts?text=%E6%94%B6%E7%9B%8A,0.0
 6,收音机,shou yin ji,shōu yīn jī,shou1 yin1 ji1,radio (set),名,https://api.wohuimandarin.com/nls/tts?text=%E6%94%B6%E9%9F%B3%E6%9C%BA,0.0
 6,手法,shou fa,shǒu fǎ,shou3 fa3,skill; technique,名,https://api.wohuimandarin.com/nls/tts?text=%E6%89%8B%E6%B3%95,0.0
-6,守护,shou hu,shǒu hù,shou3 hu4,guard; defend; ward,动,https://api.wohuimandarin.com/nls/tts?text=%E5%AE%88%E6%8A%A4,2.0
+6,守护,shou hu,shǒu hù,shou3 hu4,guard; defend; ward,动,https://api.wohuimandarin.com/nls/tts?text=%E5%AE%88%E6%8A%A4,3.0
 6,手势,shou shi,shǒu shì,shou3 shi4,gesture; sign; signal,名,https://api.wohuimandarin.com/nls/tts?text=%E6%89%8B%E5%8A%BF,0.0
 6,首饰,shou shi,shǒu shì,shou3 shi4,head ornament,名,https://api.wohuimandarin.com/nls/tts?text=%E9%A6%96%E9%A5%B0,0.0
 6,首要,shou yao,shǒu yào,shou3 yao4,of the first importance;chief,形,https://api.wohuimandarin.com/nls/tts?text=%E9%A6%96%E8%A6%81,0.0
@@ -4366,7 +4366,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 6,微不足道,wei bu zu dao,wēi bù zú dào,wei1 bu4 zu2 dao4,not worth mentioning; insignificant,,https://api.wohuimandarin.com/nls/tts?text=%E5%BE%AE%E4%B8%8D%E8%B6%B3%E9%81%93,0.0
 6,威风,wei feng,wēi fēng,wei1 feng1,power and prestige,名/形,https://api.wohuimandarin.com/nls/tts?text=%E5%A8%81%E9%A3%8E,0.0
 6,微观,wei guan,wēi guān,wei1 guan1,microcosmic,形,https://api.wohuimandarin.com/nls/tts?text=%E5%BE%AE%E8%A7%82,0.0
-6,危机,wei ji,wēi jī,wei1 ji1,crisis; crunch,名,https://api.wohuimandarin.com/nls/tts?text=%E5%8D%B1%E6%9C%BA,3.0
+6,危机,wei ji,wēi jī,wei1 ji1,crisis; crunch,名,https://api.wohuimandarin.com/nls/tts?text=%E5%8D%B1%E6%9C%BA,4.0
 6,威力,wei li,wēi lì,wei1 li4,force; power; might,名,https://api.wohuimandarin.com/nls/tts?text=%E5%A8%81%E5%8A%9B,0.0
 6,威望,wei wang,wēi wàng,wei1 wang4,prestige,名,https://api.wohuimandarin.com/nls/tts?text=%E5%A8%81%E6%9C%9B,0.0
 6,威信,wei xin,wēi xìn,wei1 xin4,prestige,名,https://api.wohuimandarin.com/nls/tts?text=%E5%A8%81%E4%BF%A1,0.0
@@ -4479,7 +4479,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 6,相声,xiang sheng,xiàng sheng,xiang4 sheng0,comic dialog,名,https://api.wohuimandarin.com/nls/tts?text=%E7%9B%B8%E5%A3%B0,0.0
 6,向往,xiang wang,xiàng wǎng,xiang4 wang3,yearn for; look forward to,动,https://api.wohuimandarin.com/nls/tts?text=%E5%90%91%E5%BE%80,0.0
 6,削,xiao,xiāo,xiao1,cut,动,https://api.wohuimandarin.com/nls/tts?text=xi%C4%81o,0.0
-6,消除,xiao chu,xiāo chú,xiao1 chu2,eliminate; dispel; clear up,动,https://api.wohuimandarin.com/nls/tts?text=%E6%B6%88%E9%99%A4,0.0
+6,消除,xiao chu,xiāo chú,xiao1 chu2,eliminate; dispel; clear up,动,https://api.wohuimandarin.com/nls/tts?text=%E6%B6%88%E9%99%A4,1.0
 6,消毒,xiao du,xiāo dú,xiao1 du2,disinfect; sterilise,动,https://api.wohuimandarin.com/nls/tts?text=%E6%B6%88%E6%AF%92,0.0
 6,消防,xiao fang,xiāo fáng,xiao1 fang2,extinguish and protect; fire control,动,https://api.wohuimandarin.com/nls/tts?text=%E6%B6%88%E9%98%B2,0.0
 6,消耗,xiao hao,xiāo hào,xiao1 hao4,consume; use up; deplete,动,https://api.wohuimandarin.com/nls/tts?text=%E6%B6%88%E8%80%97,0.0
@@ -4530,7 +4530,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 6,性命,xing ming,xìng mìng,xing4 ming4,life,名,https://api.wohuimandarin.com/nls/tts?text=%E6%80%A7%E5%91%BD,0.0
 6,性能,xing neng,xìng néng,xing4 neng2,function; property; nature,名,https://api.wohuimandarin.com/nls/tts?text=%E6%80%A7%E8%83%BD,0.0
 6,兴致勃勃,xing zhi bo bo,xìng zhì bó bó,xing4 zhi4 bo2 bo2,be in high spirits; cheerful and energetic,,https://api.wohuimandarin.com/nls/tts?text=%E5%85%B4%E8%87%B4%E5%8B%83%E5%8B%83,0.0
-6,凶恶,xiong e,xiōng è,xiong1 e4,fierce; ferocious; malevolent,形,https://api.wohuimandarin.com/nls/tts?text=%E5%87%B6%E6%81%B6,2.0
+6,凶恶,xiong e,xiōng è,xiong1 e4,fierce; ferocious; malevolent,形,https://api.wohuimandarin.com/nls/tts?text=%E5%87%B6%E6%81%B6,3.0
 6,胸怀,xiong huai,xiōng huái,xiong1 huai2,mind; heart; breast,名,https://api.wohuimandarin.com/nls/tts?text=%E8%83%B8%E6%80%80,0.0
 6,凶手,xiong shou,xiōng shǒu,xiong1 shou3,murderer; assassin; assailant,名,https://api.wohuimandarin.com/nls/tts?text=%E5%87%B6%E6%89%8B,0.0
 6,胸膛,xiong tang,xiōng táng,xiong1 tang2,breast; thorax; chest,名,https://api.wohuimandarin.com/nls/tts?text=%E8%83%B8%E8%86%9B,0.0
@@ -4714,7 +4714,7 @@ level,hanzi,pinyin,pinyin_tone,pinyin_num,english,pos,tts_url,personal_interacti
 6,预算,yu suan,yù suàn,yu4 suan4,budget,名,https://api.wohuimandarin.com/nls/tts?text=%E9%A2%84%E7%AE%97,0.0
 6,欲望,yu wang,yù wàng,yu4 wang4,desire; wish,名,https://api.wohuimandarin.com/nls/tts?text=%E6%AC%B2%E6%9C%9B,0.0
 6,预先,yu xian,yù xiān,yu4 xian1,in advance; beforehand,副,https://api.wohuimandarin.com/nls/tts?text=%E9%A2%84%E5%85%88,0.0
-6,预言,yu yan,yù yán,yu4 yan2,prophesy; predict; foretell,动/名,https://api.wohuimandarin.com/nls/tts?text=%E9%A2%84%E8%A8%80,2.0
+6,预言,yu yan,yù yán,yu4 yan2,prophesy; predict; foretell,动/名,https://api.wohuimandarin.com/nls/tts?text=%E9%A2%84%E8%A8%80,3.0
 6,寓言,yu yan,yù yán,yu4 yan2,fable; allegory; parable,名,https://api.wohuimandarin.com/nls/tts?text=%E5%AF%93%E8%A8%80,0.0
 6,预兆,yu zhao,yù zhào,yu4 zhao4,omen; sign; harbinger,名,https://api.wohuimandarin.com/nls/tts?text=%E9%A2%84%E5%85%86,0.0
 6,冤枉,yuan wang,yuān wang,yuan1 wang5,wrong; treat unjustly,动/形,https://api.wohuimandarin.com/nls/tts?text=%E5%86%A4%E6%9E%89,0.0
